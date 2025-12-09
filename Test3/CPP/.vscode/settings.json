@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "*.cpp": "cpp",
+        "*.s": "wat",
+        "type_traits": "cpp"
+    }
+}

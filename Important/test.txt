@@ -1,0 +1,3 @@
+Hello World
+Pointer = 12
+Another Pointer = 25
